@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; 
+    box-sizing: border-box;
+}
+
+.container {
+    width: 800px; 
+    padding: 0; 
+    box-shadow: none; 
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset {
+    padding-top: 30px;
+}
+
+form {
+    padding: 0 20px 20px 20px;
+}
+
+.form-group {
+    margin-bottom: 15px; 
+    display: flex;
+    align-items: flex-start; 
+}
+
+.form-group label {
+    display: block;
+    width: 150px;
+    text-align: right; 
+    padding-right: 15px; 
+    box-sizing: border-box;
+    font-size: 0.9em; 
+    padding-top: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    flex-grow: 1; 
+    padding: 7px; 
+    border: 1px solid black; 
+    font-size: 0.9em; 
+    box-sizing: border-box;
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; 
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px; 
+}
+
+
+.custom-select-wrapper {
+    position: relative;
+    flex-grow: 1;
+    max-width: 150px; 
+}
+
+.custom-select-wrapper select {
+    width: 100%;
+    padding-right: 25px; 
+}
+
+.select-arrow {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; 
+    color: black;
+    font-size: 0.7em; 
+}
+
+
+.input-with-prefix {
+    display: flex;
+    flex-grow: 1;
+}
+
+.input-with-prefix .prefix {
+    padding: 7px;
+    border: 1px solid black;
+    border-right: none; 
+    font-size: 0.9em;
+    box-sizing: border-box;
+    flex-shrink: 0; 
+}
+
+.input-with-prefix input {
+    border-left: none; 
+    flex-grow: 1;
+}
+
+
+#nama_tempat_wisata,
+#deskripsi_wisata,
+#alamat_lengkap {
+    max-width: 350px; 
+}
+
+#kontak_person,
+#no_hp_telpon,
+#email,
+#latitude_longitude {
+    max-width: 200px;
+}
+
+#alamat_web {
+    max-width: 290px; 
+}
+.input-with-prefix #alamat_web {
+    max-width: calc(100% - 58px); 
+}
+
+
+.form-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 150px; 
+}
+
+.btn {
+    background-color: white;
+    color: black;
+    padding: 8px 15px;
+    border: 1px solid black; 
+    border-radius: 0; 
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-right: 10px;
+    min-width: 70px; 
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #f0f0f0; 
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Rekreasi Kuliner</title>
+    <link rel="stylesheet" href="css/madu.css">
+</head>
+<body>
+    <fieldset>
+            
+        <legend>Form Registrasi Rekreasi Kuliner</legend>
+            <div class="container">
+
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="nama_tempat_wisata">Nama Tempat Wisata</label>
+                <input type="text" id="nama_tempat_wisata" name="nama_tempat_wisata">
+            </div>
+
+            <div class="form-group">
+                <label for="jenis_wisata">Jenis Wisata</label>
+                <div class="custom-select-wrapper">
+                    <select id="jenis_wisata" name="jenis_wisata">
+                        <option value="kedai_kopi">Kedai Kopi</option>
+                        <option value="restoran">Restoran</option>
+                        <option value="kafe">Kafe</option>
+                        <option value="taman">Taman</option>
+                    </select>
+                    <span class="select-arrow">&#9660;</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="deskripsi_wisata">Deskripsi Wisata</label>
+                <textarea id="deskripsi_wisata" name="deskripsi_wisata"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="kontak_person">Kontak Person</label>
+                <input type="text" id="kontak_person" name="kontak_person">
+            </div>
+
+            <div class="form-group">
+                <label for="no_hp_telpon">No HP/Telpon</label>
+                <input type="text" id="no_hp_telpon" name="no_hp_telpon">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label for="alamat_web">Alamat Web</label>
+                <div class="input-with-prefix">
+                    <span class="prefix">http://</span>
+                    <input type="text" id="alamat_web" name="alamat_web">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="alamat_lengkap">Alamat Lengkap</label>
+                <input type="text" id="alamat_lengkap" name="alamat_lengkap">
+            </div>
+
+            <div class="form-group">
+                <label for="latitude_longitude">Latitude,Longitude</label>
+                <input type="text" id="latitude_longitude" name="latitude_longitude">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn">Daftar</button>
+                <button type="button" class="btn">Batal</button>
+            </div>
+        </form>
+    </fieldset>
+
+    </div>
+</body>
+</html>
